@@ -1,5 +1,7 @@
 == Intro ==
-We begin with the <code>Sim</code> class, which is meant to be subclassed for various types of simulations. This class provides a <code>run</code> method, which will initiate the simulation. Since we are simulating signaling games, the <code>run</code> method takes an argument <code>num_iterations</code>, which is how many times the game will be repeated. The <code>run</code> method also creates a <code>Run<code> object, which allows a simulation to be run multiple times with the same initial conditions.
+We begin with the <code>Sim</code> class, which is meant to be subclassed for various types of simulations.
+
+
 
 == Players ==
 A simulation 
