@@ -1,6 +1,6 @@
 # Intro
 
-Our goal is to plausibly simulate a online ad exchange based on signaling games. Additionally, we want to provide some basic tools to facilitate the creation of other signaling game simulations. Our ad exchange simulation consists of two sequential games: the Auction Game followed by the Ad Game. 
+Our goal is to plausibly simulate a online ad exchange based on signaling games. Additionally, we want to provide some basic tools to facilitate the creation of other signaling game simulations. Our ad exchange simulation consists of two sequential games: the Auction Game followed by the Ad Game.
 
 # Players
 
