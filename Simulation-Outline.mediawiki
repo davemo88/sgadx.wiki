@@ -1,6 +1,0 @@
-Intro
-
-We begin with the <code>Player</code> class. Since we are simulating signaling games, the <code>Player</code> class provides the attributes and functions we are used to in signaling games. Thus each player has features which describe its type and methods to send messages and perform actions. A basic <code>Player</code> object can be either sender or receiver in a signaling game.
-
-For our ad exchange signaling game, we define four subclasses of <code>Player</code>: <code>Consumer</code>, <code>Advertiser</code>, <code>Recommender</code>, and <code>Verifier</code>.
-
