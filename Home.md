@@ -1,6 +1,6 @@
 # Welcome to the sgadx wiki!
   
-sgadx stands for Signaling Game Ad Exchange. The following is an outline of our project:
+sgadx stands for Signaling Game Ad Exchange. Our goal is to use signaling games to plausibly simulate an online ad exchange. Additionally, we want to create some basic tools to facilitate the creation of other signaling game simulations (probably broken into separate repository later). This wiki will be used to document the code as well as project itself. The following is an outline of our project:
 
 1. Ad Exchanges
  1. Publishers & Advertisers
@@ -24,7 +24,3 @@ sgadx stands for Signaling Game Ad Exchange. The following is an outline of our 
 4. Simulation Results
  1. Naive Attribution
  2. Improved Attribution
-
-# Intro
-
-Our goal is to use signaling games to plausibly simulate an online ad exchange. Additionally, we want to provide some basic tools to facilitate the creation of other signaling game simulations (probably broken into separate repository later). This wiki will be used to document the code as well as project itself.
