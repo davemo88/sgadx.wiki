@@ -14,7 +14,7 @@ sgadx stands for Signaling Game Ad Exchange. The following is an outline of our 
  3. Costly Signaling
  4. Recommenders and Verifiers
  5. Iterated Signaling Games
-3. Ad Exchange Signaling Game
+3. Signaling Game Ad Exchange
  1. Consumers
  2. Advertisers
  3. Auction Game
