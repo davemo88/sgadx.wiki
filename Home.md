@@ -21,6 +21,11 @@ sgadx stands for Signaling Game Ad Exchange. Our goal is to use signaling games 
  4. Ad Game
  5. Third Party Data as Recommendation
  6. Attribution as Verification
-4. Simulation Results
- 1. Naive Attribution
- 2. Improved Attribution
+4. Simulation
+ 1. Agent-based Model
+ 2. Python Implementation
+ 3. Simulation Procedure
+5. Simulation Results
+ 1. Resource Constraints
+ 2. Naive Attribution
+ 3. Improved Attribution
