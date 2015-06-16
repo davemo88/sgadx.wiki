@@ -18,13 +18,15 @@ First we wish show that the basic function of an ad exchange is appropriately de
 
 # Ad Exchange Simulation Outline
 
-An Ad Exchange is a technology platform that brings the supply and demand sides of online advertising together. The supply side consists of publishers and ad networks. A publisher is a single site (that _publishes_ content) and an ad network is a collection of sites, web pages, and perhaps even more. Publishers and  The demand side 
+An Ad Exchange is a technology platform that brings the supply and demand sides of online advertising together. The supply side consists of publishers. A publisher is an entity with ad space to sell, e.g. the owner of a website. The demand side is made up of advertisers who wish to show ads to consumers via the publishers' ad space.
 
-Our ad exchange simulation consists of two sequential games: the Auction Game followed by the Ad Game.
+The publishers' ad space is usually sold via an auction. Whenever a consumer visit a page which has ad space listed on the exchange, the advertisers have a chance to bid for the opportunity to show an ad. The winning advertiser's ad is displayed on the page the consumer is visiting and the consumer may then interact with the ad or perhaps ignore it completely.
+
+We simulate this process using two variants of signaling games: the Auction Game and the Ad Game. Each iteration of our simulation consists of an Auction Game followed by an Ad Game.
 
 ## Auction Game
 
-The Auction Game 
+
 
 ## DMPs
 ## closed auction of advertisers with good reps / good fits
