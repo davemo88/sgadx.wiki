@@ -1,0 +1,1 @@
+An Ad Exchange is digital marketplace which facilitate the sale and purchase of online ads. 
