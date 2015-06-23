@@ -8,6 +8,7 @@ sgadx stands for Signaling Game Ad Exchange. Our goal is to use signaling games 
  3. Role of the Exchange
  4. Third Party Data
  5. Attribution
+ 6. Ad Fraud
 2. Signaling Games
  1. Basic Model
  2. Equilibria
